@@ -8,7 +8,6 @@ header{background:#05192d;color:#fff;border-radius:8px;padding:24px 28px;margin-
 h1{margin:0 0 6px;font-size:27px} header p{margin:0;color:#c8d3df}
 .stats{display:flex;gap:28px;flex-wrap:wrap;margin-top:18px}
 .stats b{display:block;font-size:22px;color:#03ef62}
-.notice{background:#fff4e2;border:1px solid #e0b36a;border-radius:6px;padding:11px 16px}
 h2{font-size:20px;margin:28px 0 10px}
 article{background:#fff;border:1px solid #d9e0e8;border-left:5px solid #7a8899;
 border-radius:6px;padding:16px 20px;margin-bottom:12px}
@@ -17,50 +16,49 @@ h3{margin:0;font-size:17px} .meta{color:#546477;font-size:14px;margin:2px 0 12px
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .pair div{background:#f3f5f8;border-radius:5px;padding:10px 13px;overflow-wrap:anywhere}
 .pair strong{display:block;font-size:13px;color:#546477}
-.flag{color:#a33a12;font-weight:600} article p{margin:12px 0 0}
+article p{margin:12px 0 0}
 @media(max-width:640px){.pair{grid-template-columns:1fr}}
 </style></head><body><main>
 <header><h1>PDF revision review</h1><p>Reviewed by claude-opus-5-6</p>
 <div class="stats"><div><b>8</b>material</div>
 <div><b>4</b>cosmetic</div><div><b>7</b>flagged for review</div>
 <div><b>$0.1410</b>calculated API cost</div></div></header>
-<div class="notice">Written by an AI model. Check each item against both PDFs first.</div>
 <p>The revised report has 12 confirmed edits: 8 material and 4 cosmetic. It should not go to stakeholders yet, because 6 of the material edits conflict with other parts of the report: operating profit ($596K on page 1, $546K on page 6), gross margin (40.8% but still marked On target), the swapped Midwest and Mountain return rates, the swapped Stores and Online lines, the 3.0% conversion target line, and November freight (268, which no longer fits the 2,276 total). The other 2 material edits are the removed footnote on West&#x27;s one-time $310K wholesale order, which also needs human review, and the freight savings date, which moved from Q2 to Q1 2027 and should be confirmed with the report owner. The cosmetic edits are the date format, the regional section heading, the regional chart color, and the position of the Decision needed box. No changes were found on pages 2 and 5.</p><h2>Material changes (8)</h2><article class="material">
 <h3>Operating profit raised in the Executive Summary</h3>
-<div class="meta">Page 1 | Executive Summary</div>
+<div class="meta">Page 1 | Executive Summary | Flagged for review</div>
 <div class="pair"><div><strong>Before</strong>Operating profit was $546K</div>
 <div><strong>After</strong>Operating profit was $596K</div></div>
-<p>The headline profit is $50K higher but conflicts with page 6 of the revised report, which still calculates operating profit as $546K ($2,822K less $2,276K).</p><p class="flag">Check by hand before you rely on this</p></article><article class="material">
+<p>The headline profit is $50K higher but conflicts with page 6 of the revised report, which still calculates operating profit as $546K ($2,822K less $2,276K).</p></article><article class="material">
 <h3>November gross margin lowered</h3>
-<div class="meta">Page 1 | KPI Scorecard</div>
+<div class="meta">Page 1 | KPI Scorecard | Flagged for review</div>
 <div class="pair"><div><strong>Before</strong>Gross margin, November: 41.8% (target 41.0%, status On target)</div>
 <div><strong>After</strong>Gross margin, November: 40.8% (target 41.0%, status On target)</div></div>
-<p>The new figure is below the 41.0% target and below October&#x27;s 41.5%, yet the status still says On target. It also conflicts with page 6, where gross profit of $2,822K on revenue of $6.75M gives about 41.8%.</p><p class="flag">Check by hand before you rely on this</p></article><article class="material">
+<p>The new figure is below the 41.0% target and below October&#x27;s 41.5%, yet the status still says On target. It also conflicts with page 6, where gross profit of $2,822K on revenue of $6.75M gives about 41.8%.</p></article><article class="material">
 <h3>Midwest and Mountain return rates swapped</h3>
-<div class="meta">Page 3 | Revenue by Region / Regional Revenue</div>
+<div class="meta">Page 3 | Revenue by Region / Regional Revenue | Flagged for review</div>
 <div class="pair"><div><strong>Before</strong>Return rate: Midwest 4.7%, Mountain 7.9%</div>
 <div><strong>After</strong>Return rate: Midwest 7.9%, Mountain 4.7%</div></div>
-<p>The region with the highest return rate changes from Mountain to Midwest. The order-weighted total would be about 6.0% with the swapped rates, but the table still shows 5.7%, which matches the original values.</p><p class="flag">Check by hand before you rely on this</p></article><article class="material">
+<p>The region with the highest return rate changes from Mountain to Midwest. The order-weighted total would be about 6.0% with the swapped rates, but the table still shows 5.7%, which matches the original values.</p></article><article class="material">
 <h3>West one-time wholesale order footnote removed</h3>
-<div class="meta">Page 3 | Revenue by Region / Regional Revenue</div>
+<div class="meta">Page 3 | Revenue by Region / Regional Revenue | Flagged for review</div>
 <div class="pair"><div><strong>Before</strong>Row labeled &quot;West*&quot; with the footnote &quot;* West includes a one-time wholesale order of $310K that is not expected to repeat in December.&quot;</div>
 <div><strong>After</strong>Row labeled &quot;West&quot; with no asterisk and no footnote</div></div>
-<p>Readers no longer learn that $310K of West&#x27;s $1,690K revenue is not expected to repeat. The region&#x27;s +8.2% growth could be mistaken for an ongoing trend.</p><p class="flag">Check by hand before you rely on this</p></article><article class="material">
+<p>Readers no longer learn that $310K of West&#x27;s $1,690K revenue is not expected to repeat. The region&#x27;s +8.2% growth could be mistaken for an ongoing trend.</p></article><article class="material">
 <h3>Stores and Online lines swapped in channel chart</h3>
-<div class="meta">Page 4 | Channel Trends</div>
+<div class="meta">Page 4 | Channel Trends | Flagged for review</div>
 <div class="pair"><div><strong>Before</strong>Net revenue by channel: Stores (navy circles) falls from about $3.62M in June to $3.12M in November; Online (orange squares) rises from about $2.48M to $3.63M and passes Stores in October</div>
 <div><strong>After</strong>Net revenue by channel: Stores (navy circles) rises from about $2.48M in June to $3.63M in November; Online (orange squares) falls from about $3.62M to $3.12M and drops below Stores in October</div></div>
-<p>The chart now shows stores overtaking online, which reverses the channel story. It contradicts the Executive Summary, which says online passed stores in October, and the Closing Summary, which cites online growth and softer store sales.</p><p class="flag">Check by hand before you rely on this</p></article><article class="material">
+<p>The chart now shows stores overtaking online, which reverses the channel story. It contradicts the Executive Summary, which says online passed stores in October, and the Closing Summary, which cites online growth and softer store sales.</p></article><article class="material">
 <h3>Conversion target line lowered in chart</h3>
-<div class="meta">Page 4 | Channel Trends</div>
+<div class="meta">Page 4 | Channel Trends | Flagged for review</div>
 <div class="pair"><div><strong>Before</strong>Online conversion rate chart: dashed target line at 3.2%, with every weekly point below it</div>
 <div><strong>After</strong>Online conversion rate chart: dashed target line at 3.0%, with the Nov 16 and Nov 23 points above it</div></div>
-<p>Conversion now appears to have beaten its target in late November. This conflicts with page 1, which still lists a 3.2% target, a Below target status, and a note that targets have not been restated.</p><p class="flag">Check by hand before you rely on this</p></article><article class="material">
+<p>Conversion now appears to have beaten its target in late November. This conflicts with page 1, which still lists a 3.2% target, a Below target status, and a note that targets have not been restated.</p></article><article class="material">
 <h3>November freight cost lowered</h3>
-<div class="meta">Page 6 | Operating Costs</div>
+<div class="meta">Page 6 | Operating Costs | Flagged for review</div>
 <div class="pair"><div><strong>Before</strong>Freight, November: 286</div>
 <div><strong>After</strong>Freight, November: 268</div></div>
-<p>Freight now appears to fall from October&#x27;s 271 and sit close to the 265 budget, instead of rising well above it. The revised lines add up to 2,258, but the total still shows 2,276, so the digits may have been transposed.</p><p class="flag">Check by hand before you rely on this</p></article><article class="material">
+<p>Freight now appears to fall from October&#x27;s 271 and sit close to the 265 budget, instead of rising well above it. The revised lines add up to 2,258, but the total still shows 2,276, so the digits may have been transposed.</p></article><article class="material">
 <h3>Freight savings date moved earlier</h3>
 <div class="meta">Page 6 | Outlook</div>
 <div class="pair"><div><strong>Before</strong>The Reno carrier contract should cut freight costs by $35K a month by the end of Q2 2027.</div>

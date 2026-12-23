@@ -15,7 +15,6 @@ header{background:#05192d;color:#fff;border-radius:8px;padding:24px 28px;margin-
 h1{margin:0 0 6px;font-size:27px} header p{margin:0;color:#c8d3df}
 .stats{display:flex;gap:28px;flex-wrap:wrap;margin-top:18px}
 .stats b{display:block;font-size:22px;color:#03ef62}
-.notice{background:#fff4e2;border:1px solid #e0b36a;border-radius:6px;padding:11px 16px}
 h2{font-size:20px;margin:28px 0 10px}
 article{background:#fff;border:1px solid #d9e0e8;border-left:5px solid #7a8899;
 border-radius:6px;padding:16px 20px;margin-bottom:12px}
@@ -24,7 +23,7 @@ h3{margin:0;font-size:17px} .meta{color:#546477;font-size:14px;margin:2px 0 12px
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .pair div{background:#f3f5f8;border-radius:5px;padding:10px 13px;overflow-wrap:anywhere}
 .pair strong{display:block;font-size:13px;color:#546477}
-.flag{color:#a33a12;font-weight:600} article p{margin:12px 0 0}
+article p{margin:12px 0 0}
 @media(max-width:640px){.pair{grid-template-columns:1fr}}
 """
 
@@ -38,14 +37,13 @@ def page_label(finding):
 
 def render_finding(finding):
     """Build one card. Every model-written string goes through escape()."""
-    flag = '<p class="flag">Check by hand before you rely on this</p>' \
-        if finding["needs_human_review"] else ""
+    flag = " | Flagged for review" if finding["needs_human_review"] else ""
     return f"""<article class="{escape(finding['change_type'])}">
 <h3>{escape(finding['title'])}</h3>
-<div class="meta">{escape(page_label(finding))} | {escape(finding['section'])}</div>
+<div class="meta">{escape(page_label(finding))} | {escape(finding['section'])}{flag}</div>
 <div class="pair"><div><strong>Before</strong>{escape(finding['before'])}</div>
 <div><strong>After</strong>{escape(finding['after'])}</div></div>
-<p>{escape(finding['impact'])}</p>{flag}</article>"""
+<p>{escape(finding['impact'])}</p></article>"""
 
 
 def render(run):
@@ -68,7 +66,6 @@ def render(run):
 <div class="stats"><div><b>{len(groups['material'])}</b>material</div>
 <div><b>{len(groups['cosmetic'])}</b>cosmetic</div><div><b>{to_check}</b>flagged for review</div>
 <div><b>${run['cost_usd']['total']:.4f}</b>calculated API cost</div></div></header>
-<div class="notice">Written by an AI model. Check each item against both PDFs first.</div>
 <p>{escape(review['summary'])}</p>{sections}</main></body></html>
 """
 
