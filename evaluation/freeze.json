@@ -1,0 +1,11 @@
+{
+  "frozen_at_utc": "2026-12-23T19:19:04+00:00",
+  "sha256": {
+    "fixture/original.pdf": "2b0504dd346f7be68fc37bd8875490311a808f4936519f588ffb55aaeb20b869",
+    "fixture/revised.pdf": "4eb940e0d48574e22d9860fbf2740b698d6f461ef7b177320b322e2e9d8a14df",
+    "evaluation/manifest.json": "b2f05ed82c675fa67527e77b675e74274d6956bad1da53e01ad7b2cecf1512f5",
+    "evaluation/scoring_rubric.md": "fc271cd41e6268d10a536ca6afeb77cfb9c9f6962ed094fc26e74f1cdb26daf9",
+    "revision_checker.py": "42b486696ea98a1d0a26841fe7b21c9148d752f4f2e3c588f404f38429fcdcaa",
+    "score_runs.py": "cf14a6ef3ab20223b0236b7fb200323efd7fdef35ca71f57c5f96a9b632c6988"
+  }
+}

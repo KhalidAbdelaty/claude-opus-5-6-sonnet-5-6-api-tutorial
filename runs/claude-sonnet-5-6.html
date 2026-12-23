@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PDF revision review</title><style>
+body{margin:0;background:#f3f5f8;color:#1c2733;font:16px/1.5 "Segoe UI",Arial,sans-serif}
+main{max-width:1020px;margin:0 auto;padding:32px 24px}
+header{background:#05192d;color:#fff;border-radius:8px;padding:24px 28px;margin-bottom:18px}
+h1{margin:0 0 6px;font-size:27px} header p{margin:0;color:#c8d3df}
+.stats{display:flex;gap:28px;flex-wrap:wrap;margin-top:18px}
+.stats b{display:block;font-size:22px;color:#03ef62}
+.notice{background:#fff4e2;border:1px solid #e0b36a;border-radius:6px;padding:11px 16px}
+h2{font-size:20px;margin:28px 0 10px}
+article{background:#fff;border:1px solid #d9e0e8;border-left:5px solid #7a8899;
+border-radius:6px;padding:16px 20px;margin-bottom:12px}
+article.material{border-left-color:#c8434f}
+h3{margin:0;font-size:17px} .meta{color:#546477;font-size:14px;margin:2px 0 12px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pair div{background:#f3f5f8;border-radius:5px;padding:10px 13px;overflow-wrap:anywhere}
+.pair strong{display:block;font-size:13px;color:#546477}
+.flag{color:#a33a12;font-weight:600} article p{margin:12px 0 0}
+@media(max-width:640px){.pair{grid-template-columns:1fr}}
+</style></head><body><main>
+<header><h1>PDF revision review</h1><p>Reviewed by claude-sonnet-5-6</p>
+<div class="stats"><div><b>8</b>material</div>
+<div><b>4</b>cosmetic</div><div><b>6</b>to check by hand</div>
+<div><b>$0.0783</b>calculated API cost</div></div></header>
+<div class="notice">Written by an AI model. Check each item against both PDFs first.</div>
+<p>I found 12 distinct edits: 8 material and 4 cosmetic. Resolve these conflicts before sending: operating profit ($596K vs. $546K), gross margin (40.8% marked &quot;On target&quot;), swapped return rates that no longer match the total, reversed channel chart series, a 3.0% conversion target line against a stated 3.2%, and a freight figure that no longer adds to the cost total. Also confirm that removing the $310K one-time order footnote and moving the freight savings date to Q1 2027 were intended.</p><h2>Material changes (8)</h2><article class="material">
+<h3>Operating profit changed in Executive Summary</h3>
+<div class="meta">Page 1 | Executive Summary</div>
+<div class="pair"><div><strong>Before</strong>Operating profit was $546K.</div>
+<div><strong>After</strong>Operating profit was $596K.</div></div>
+<p>The headline profit is $50K higher. It conflicts with page 6, which still shows $2,822K gross profit less $2,276K operating costs, or $546K.</p><p class="flag">Check by hand before you rely on this</p></article><article class="material">
+<h3>Gross margin lowered in KPI Scorecard</h3>
+<div class="meta">Page 1 | KPI Scorecard</div>
+<div class="pair"><div><strong>Before</strong>November gross margin 41.8%, against a 41.0% target, status &quot;On target&quot;.</div>
+<div><strong>After</strong>November gross margin 40.8%, against a 41.0% target, status still &quot;On target&quot;.</div></div>
+<p>The new figure is below target and below October&#x27;s 41.5%, contradicting the status. It also does not match page 6 gross profit of $2,822K on $6.75M revenue, which is about 41.8%.</p><p class="flag">Check by hand before you rely on this</p></article><article class="material">
+<h3>Midwest and Mountain return rates swapped</h3>
+<div class="meta">Page 3 | Regional Revenue</div>
+<div class="pair"><div><strong>Before</strong>Midwest return rate 4.7%; Mountain 7.9%.</div>
+<div><strong>After</strong>Midwest return rate 7.9%; Mountain 4.7%.</div></div>
+<p>This changes which region appears to have the highest return rate. Weighted by orders, the revised rows give about 6.0%, but the total still says 5.7%, which matches the original rows.</p><p class="flag">Check by hand before you rely on this</p></article><article class="material">
+<h3>West one-time wholesale order disclosure removed</h3>
+<div class="meta">Page 3 | Regional Revenue</div>
+<div class="pair"><div><strong>Before</strong>&quot;West*&quot; is footnoted: &quot;West includes a one-time wholesale order of $310K that is not expected to repeat in December.&quot;</div>
+<div><strong>After</strong>&quot;West&quot; has no asterisk, and the footnote is gone.</div></div>
+<p>Readers can no longer tell that $310K of West revenue is non-recurring, so they may overstate the region&#x27;s underlying growth and run rate.</p></article><article class="material">
+<h3>Channel revenue series reversed in chart</h3>
+<div class="meta">Page 4 | Channel Trends</div>
+<div class="pair"><div><strong>Before</strong>Stores (navy circles) fall from about $3.62M in June to $3.12M in November. Online (orange squares) rises from about $2.48M to $3.63M, passing Stores in October.</div>
+<div><strong>After</strong>Stores (navy circles) rise from about $2.48M in June to $3.63M in November. Online (orange squares) falls from about $3.62M to $3.12M, dropping below Stores in October.</div></div>
+<p>The chart now shows the opposite channel trend. It contradicts the Executive Summary and Closing Summary, which say online is ahead and growing while store sales are softer.</p><p class="flag">Check by hand before you rely on this</p></article><article class="material">
+<h3>Conversion target line lowered in chart</h3>
+<div class="meta">Page 4 | Channel Trends</div>
+<div class="pair"><div><strong>Before</strong>The dashed target line is at 3.2%, and all weekly conversion points are below it.</div>
+<div><strong>After</strong>The dashed target line is at 3.0%, and the Nov 16 and Nov 23 points are above it.</div></div>
+<p>The chart suggests conversion now beats target. This conflicts with the 3.2% target and &quot;Below target&quot; status on page 1.</p><p class="flag">Check by hand before you rely on this</p></article><article class="material">
+<h3>November freight cost changed</h3>
+<div class="meta">Page 6 | Operating Costs</div>
+<div class="pair"><div><strong>Before</strong>November freight 286, above October&#x27;s 271 and the 265 budget.</div>
+<div><strong>After</strong>November freight 268, below October&#x27;s 271 and slightly above the 265 budget.</div></div>
+<p>Freight now appears to have fallen and be nearly on budget. The revised rows add to 2,258, but the total is still 2,276.</p><p class="flag">Check by hand before you rely on this</p></article><article class="material">
+<h3>Freight savings timing moved earlier</h3>
+<div class="meta">Page 6 | Outlook</div>
+<div class="pair"><div><strong>Before</strong>The Reno carrier contract should cut freight costs by $35K a month by the end of Q2 2027.</div>
+<div><strong>After</strong>The Reno carrier contract should cut freight costs by $35K a month by the end of Q1 2027.</div></div>
+<p>The savings are now promised one quarter earlier, which affects expectations and the case for approving the contract.</p></article><h2>Cosmetic changes (4)</h2><article class="cosmetic">
+<h3>Preparation date format changed</h3>
+<div class="meta">Page 1 | Report header</div>
+<div class="pair"><div><strong>Before</strong>Prepared December 4, 2026</div>
+<div><strong>After</strong>Prepared 4 December 2026</div></div>
+<p>Only the date format changed; the date is the same.</p></article><article class="cosmetic">
+<h3>Regional section heading reworded</h3>
+<div class="meta">Page 3 | Revenue by Region</div>
+<div class="pair"><div><strong>Before</strong>Heading reads &quot;Revenue by Region&quot;.</div>
+<div><strong>After</strong>Heading reads &quot;Regional Revenue&quot;.</div></div>
+<p>The wording changed, but the section&#x27;s meaning is the same.</p></article><article class="cosmetic">
+<h3>Regional revenue chart recolored</h3>
+<div class="meta">Page 3 | Regional Revenue</div>
+<div class="pair"><div><strong>Before</strong>The November net revenue chart has navy bars.</div>
+<div><strong>After</strong>The same chart has teal bars, with the same regions and bar heights.</div></div>
+<p>This is a visual change only.</p></article><article class="cosmetic">
+<h3>Decision box moved to end of report</h3>
+<div class="meta">Page 6 | Operating Costs / Closing Summary</div>
+<div class="pair"><div><strong>Before</strong>The &quot;Decision needed&quot; box sits after the operating profit sentence, before Outlook.</div>
+<div><strong>After</strong>The same box, with identical wording, sits after the Closing Summary at the end of the report.</div></div>
+<p>The request and deadline are unchanged; only its placement differs, though it may be noticed later by readers.</p></article></main></body></html>

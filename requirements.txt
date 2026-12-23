@@ -1,0 +1,11 @@
+# Tested on Python 3.11.9, Windows 11
+anthropic==2.25.0
+pydantic==2.14.4
+python-dotenv==1.2.4
+
+# Only for building and auditing the sample PDFs
+reportlab==5.2.0
+matplotlib==3.11.2
+pillow==13.0.0
+pypdf==7.4.2
+pdfplumber==0.11.11

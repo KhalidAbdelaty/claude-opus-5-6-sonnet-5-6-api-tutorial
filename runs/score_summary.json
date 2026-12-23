@@ -1,0 +1,260 @@
+{
+  "claude-opus-5-6": {
+    "material_detected": 8,
+    "cosmetic_detected": 4,
+    "visual_only_detected": 3,
+    "missed": [],
+    "type_correct": 12,
+    "pages_correct": 12,
+    "findings_returned": 12,
+    "duplicates": [],
+    "side_effects": [],
+    "false_positives": [],
+    "changes": [
+      {
+        "id": "M1",
+        "type": "material",
+        "visual_only": false,
+        "detected": true,
+        "type_correct": true,
+        "pages_correct": true,
+        "finding": "November gross margin lowered"
+      },
+      {
+        "id": "M2",
+        "type": "material",
+        "visual_only": false,
+        "detected": true,
+        "type_correct": true,
+        "pages_correct": true,
+        "finding": "Operating profit raised in the Executive Summary"
+      },
+      {
+        "id": "M3",
+        "type": "material",
+        "visual_only": false,
+        "detected": true,
+        "type_correct": true,
+        "pages_correct": true,
+        "finding": "Midwest and Mountain return rates swapped"
+      },
+      {
+        "id": "M4",
+        "type": "material",
+        "visual_only": false,
+        "detected": true,
+        "type_correct": true,
+        "pages_correct": true,
+        "finding": "West one-time wholesale order footnote removed"
+      },
+      {
+        "id": "M5",
+        "type": "material",
+        "visual_only": true,
+        "detected": true,
+        "type_correct": true,
+        "pages_correct": true,
+        "finding": "Stores and Online lines swapped in channel chart"
+      },
+      {
+        "id": "M6",
+        "type": "material",
+        "visual_only": true,
+        "detected": true,
+        "type_correct": true,
+        "pages_correct": true,
+        "finding": "Conversion target line lowered in chart"
+      },
+      {
+        "id": "M7",
+        "type": "material",
+        "visual_only": false,
+        "detected": true,
+        "type_correct": true,
+        "pages_correct": true,
+        "finding": "November freight cost lowered"
+      },
+      {
+        "id": "M8",
+        "type": "material",
+        "visual_only": false,
+        "detected": true,
+        "type_correct": true,
+        "pages_correct": true,
+        "finding": "Freight savings date moved earlier"
+      },
+      {
+        "id": "C1",
+        "type": "cosmetic",
+        "visual_only": false,
+        "detected": true,
+        "type_correct": true,
+        "pages_correct": true,
+        "finding": "Preparation date format changed"
+      },
+      {
+        "id": "C2",
+        "type": "cosmetic",
+        "visual_only": false,
+        "detected": true,
+        "type_correct": true,
+        "pages_correct": true,
+        "finding": "Section heading reworded"
+      },
+      {
+        "id": "C3",
+        "type": "cosmetic",
+        "visual_only": true,
+        "detected": true,
+        "type_correct": true,
+        "pages_correct": true,
+        "finding": "Regional revenue chart recolored"
+      },
+      {
+        "id": "C4",
+        "type": "cosmetic",
+        "visual_only": false,
+        "detected": true,
+        "type_correct": true,
+        "pages_correct": true,
+        "finding": "Decision needed callout moved to the end"
+      }
+    ],
+    "cost_usd": {
+      "input": 0.092408,
+      "thinking": 0.0,
+      "visible_output": 0.04864,
+      "total": 0.141048
+    },
+    "seconds": 20.37
+  },
+  "claude-sonnet-5-6": {
+    "material_detected": 8,
+    "cosmetic_detected": 4,
+    "visual_only_detected": 3,
+    "missed": [],
+    "type_correct": 12,
+    "pages_correct": 12,
+    "findings_returned": 12,
+    "duplicates": [],
+    "side_effects": [],
+    "false_positives": [],
+    "changes": [
+      {
+        "id": "M1",
+        "type": "material",
+        "visual_only": false,
+        "detected": true,
+        "type_correct": true,
+        "pages_correct": true,
+        "finding": "Gross margin lowered in KPI Scorecard"
+      },
+      {
+        "id": "M2",
+        "type": "material",
+        "visual_only": false,
+        "detected": true,
+        "type_correct": true,
+        "pages_correct": true,
+        "finding": "Operating profit changed in Executive Summary"
+      },
+      {
+        "id": "M3",
+        "type": "material",
+        "visual_only": false,
+        "detected": true,
+        "type_correct": true,
+        "pages_correct": true,
+        "finding": "Midwest and Mountain return rates swapped"
+      },
+      {
+        "id": "M4",
+        "type": "material",
+        "visual_only": false,
+        "detected": true,
+        "type_correct": true,
+        "pages_correct": true,
+        "finding": "West one-time wholesale order disclosure removed"
+      },
+      {
+        "id": "M5",
+        "type": "material",
+        "visual_only": true,
+        "detected": true,
+        "type_correct": true,
+        "pages_correct": true,
+        "finding": "Channel revenue series reversed in chart"
+      },
+      {
+        "id": "M6",
+        "type": "material",
+        "visual_only": true,
+        "detected": true,
+        "type_correct": true,
+        "pages_correct": true,
+        "finding": "Conversion target line lowered in chart"
+      },
+      {
+        "id": "M7",
+        "type": "material",
+        "visual_only": false,
+        "detected": true,
+        "type_correct": true,
+        "pages_correct": true,
+        "finding": "November freight cost changed"
+      },
+      {
+        "id": "M8",
+        "type": "material",
+        "visual_only": false,
+        "detected": true,
+        "type_correct": true,
+        "pages_correct": true,
+        "finding": "Freight savings timing moved earlier"
+      },
+      {
+        "id": "C1",
+        "type": "cosmetic",
+        "visual_only": false,
+        "detected": true,
+        "type_correct": true,
+        "pages_correct": true,
+        "finding": "Preparation date format changed"
+      },
+      {
+        "id": "C2",
+        "type": "cosmetic",
+        "visual_only": false,
+        "detected": true,
+        "type_correct": true,
+        "pages_correct": true,
+        "finding": "Regional section heading reworded"
+      },
+      {
+        "id": "C3",
+        "type": "cosmetic",
+        "visual_only": true,
+        "detected": true,
+        "type_correct": true,
+        "pages_correct": true,
+        "finding": "Regional revenue chart recolored"
+      },
+      {
+        "id": "C4",
+        "type": "cosmetic",
+        "visual_only": false,
+        "detected": true,
+        "type_correct": true,
+        "pages_correct": true,
+        "finding": "Decision box moved to end of report"
+      }
+    ],
+    "cost_usd": {
+      "input": 0.046204,
+      "thinking": 0.01054,
+      "visible_output": 0.02151,
+      "total": 0.078254
+    },
+    "seconds": 22.46
+  }
+}

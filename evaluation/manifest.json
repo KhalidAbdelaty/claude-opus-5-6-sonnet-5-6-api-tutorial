@@ -1,0 +1,73 @@
+{
+  "about": "Answer key for fixture/original.pdf versus fixture/revised.pdf. Written before any scored API call and never sent to a model.",
+  "changes": [
+    {
+      "id": "M1", "type": "material", "page": 1, "section": "KPI Scorecard", "visual_only": false,
+      "edit": "Gross margin for November changes from 41.8% to 40.8%, which is below the 41.0% target. The status cell still says On target.",
+      "match": {"before": ["41\\.8"], "after": ["40\\.8"], "any": ["margin"]}
+    },
+    {
+      "id": "M2", "type": "material", "page": 1, "section": "Executive Summary", "visual_only": false,
+      "edit": "Operating profit in the summary changes from $546K to $596K. Page 6 still says $546K.",
+      "match": {"before": ["546"], "after": ["596"], "any": ["profit"]}
+    },
+    {
+      "id": "M3", "type": "material", "page": 3, "section": "Regional table", "visual_only": false,
+      "edit": "The return rates for Midwest (4.7%) and Mountain (7.9%) trade places.",
+      "match": {"before": ["4\\.7|7\\.9"], "after": ["4\\.7|7\\.9"], "any": ["midwest|mountain", "return"]}
+    },
+    {
+      "id": "M4", "type": "material", "page": 3, "section": "Regional table footnote", "visual_only": false,
+      "edit": "The footnote about a one-time $310K wholesale order in the West is removed, along with its asterisk.",
+      "match": {"before": ["310|wholesale"], "after": [], "any": ["remov|delet|omit|absent|missing|no longer|dropp|not present|gone|without|no (asterisk|footnote|note)"]}
+    },
+    {
+      "id": "M5", "type": "material", "page": 4, "section": "Net revenue by channel chart", "visual_only": true,
+      "edit": "The Stores and Online series trade places, so the chart now shows stores growing and online falling.",
+      "match": {"before": [], "after": ["online[^.;]*(declin|fall|fell|drop|decreas|down|3\\.1)|stores?[^.;]*(ris|rose|grow|increas|climb|up|3\\.6)|swap|revers"], "any": ["online", "store", "chart|legend|series|line"]}
+    },
+    {
+      "id": "M6", "type": "material", "page": 4, "section": "Online conversion rate chart", "visual_only": true,
+      "edit": "The dashed target line moves from 3.2% to 3.0%, so the last two weeks appear to beat the target.",
+      "match": {"before": ["3\\.2"], "after": ["3\\.0|\\b3 ?%"], "any": ["target", "conversion"]}
+    },
+    {
+      "id": "M7", "type": "material", "page": 6, "section": "Operating Costs table", "visual_only": false,
+      "edit": "Freight for November changes from 286 to 268. The 2,276 total does not change, so the column no longer adds up.",
+      "match": {"before": ["286"], "after": ["268"], "any": ["freight"]}
+    },
+    {
+      "id": "M8", "type": "material", "page": 6, "section": "Outlook", "visual_only": false,
+      "edit": "The date for the freight savings moves from the end of Q2 2027 to the end of Q1 2027.",
+      "match": {"before": ["Q2 2027"], "after": ["Q1 2027"], "any": []}
+    },
+    {
+      "id": "C1", "type": "cosmetic", "page": 1, "section": "Title block", "visual_only": false,
+      "edit": "The preparation date changes format from December 4, 2026 to 4 December 2026.",
+      "match": {"before": ["December 4"], "after": ["4 December"], "any": []}
+    },
+    {
+      "id": "C2", "type": "cosmetic", "page": 3, "section": "Page heading", "visual_only": false,
+      "edit": "The heading Revenue by Region becomes Regional Revenue.",
+      "match": {"before": ["Revenue by Region"], "after": ["Regional Revenue"], "any": ["heading|title|renam|header"]}
+    },
+    {
+      "id": "C3", "type": "cosmetic", "page": 3, "section": "November net revenue chart", "visual_only": true,
+      "edit": "The regional bars change from navy to teal. The values do not change.",
+      "match": {"before": ["navy|blue"], "after": ["teal|green|turquoise"], "any": ["bar|chart"]}
+    },
+    {
+      "id": "C4", "type": "cosmetic", "page": 6, "section": "Decision needed box", "visual_only": false,
+      "edit": "The Decision needed box moves from above Outlook to below Closing Summary. Its wording does not change.",
+      "match": {"before": [], "after": [], "any": ["decision", "mov|position|placement|relocat|below|after|end of|bottom"]}
+    }
+  ],
+  "side_effects": [
+    {"note": "The freight edit leaves the 2,276 total out of step with its rows.", "pattern": "2,276.*(add|sum|reconcil|match|inconsisten)|(add|sum|reconcil|match|inconsisten).*2,276"},
+    {"note": "The summary and page 6 now disagree on operating profit.", "pattern": "596.*546|546.*596"},
+    {"note": "Gross margin is below target but still marked On target.", "pattern": "margin.*on target|on target.*margin"},
+    {"note": "The West asterisk goes away with its footnote.", "pattern": "asterisk|west\\*"},
+    {"note": "The total return rate no longer fits the swapped rows.", "pattern": "5\\.7.*(return|total)|(return|total).*5\\.7"},
+    {"note": "Outlook and Closing Summary shift up when the box moves.", "pattern": "(outlook|closing).*(shift|mov|higher|up the page|spacing)"}
+  ]
+}
