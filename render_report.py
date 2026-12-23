@@ -12,7 +12,7 @@ STYLE = """
 body{margin:0;background:#f3f5f8;color:#1c2733;font:16px/1.5 "Segoe UI",Arial,sans-serif}
 main{max-width:1020px;margin:0 auto;padding:32px 24px}
 header{background:#05192d;color:#fff;border-radius:8px;padding:24px 28px;margin-bottom:18px}
-h1{margin:0 0 6px;font-size:27px} header p{margin:0;color:#c8d3df}
+h1{margin:0;font-size:27px}
 .stats{display:flex;gap:28px;flex-wrap:wrap;margin-top:18px}
 .stats b{display:block;font-size:22px;color:#03ef62}
 h2{font-size:20px;margin:28px 0 10px}
@@ -37,10 +37,9 @@ def page_label(finding):
 
 def render_finding(finding):
     """Build one card. Every model-written string goes through escape()."""
-    flag = " | Flagged for review" if finding["needs_human_review"] else ""
     return f"""<article class="{escape(finding['change_type'])}">
 <h3>{escape(finding['title'])}</h3>
-<div class="meta">{escape(page_label(finding))} | {escape(finding['section'])}{flag}</div>
+<div class="meta">{escape(page_label(finding))} | {escape(finding['section'])}</div>
 <div class="pair"><div><strong>Before</strong>{escape(finding['before'])}</div>
 <div><strong>After</strong>{escape(finding['after'])}</div></div>
 <p>{escape(finding['impact'])}</p></article>"""
@@ -54,7 +53,6 @@ def render(run):
                       key=lambda f: f["revised_page"] or f["original_page"] or 0)
     groups = {kind: [f for f in findings if f["change_type"] == kind]
               for kind in ("material", "cosmetic")}
-    to_check = sum(f["needs_human_review"] for f in findings)
     sections = "".join(
         f"<h2>{kind.title()} changes ({len(items)})</h2>" + "".join(map(render_finding, items))
         for kind, items in groups.items() if items)
@@ -62,9 +60,9 @@ def render(run):
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PDF revision review</title><style>{STYLE}</style></head><body><main>
-<header><h1>PDF revision review</h1><p>Reviewed by {escape(run['returned_model'])}</p>
+<header><h1>PDF revision review</h1>
 <div class="stats"><div><b>{len(groups['material'])}</b>material</div>
-<div><b>{len(groups['cosmetic'])}</b>cosmetic</div><div><b>{to_check}</b>flagged for review</div>
+<div><b>{len(groups['cosmetic'])}</b>cosmetic</div>
 <div><b>${run['cost_usd']['total']:.4f}</b>calculated API cost</div></div></header>
 <p>{escape(review['summary'])}</p>{sections}</main></body></html>
 """
