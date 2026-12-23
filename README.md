@@ -44,6 +44,8 @@ One call per model on December 23, 2026, at `medium` effort with retries off:
 
 This is one clean synthetic report and one run per model, so treat it as a case study. Your own runs can differ.
 
+The scorer matches expected words and numbers, not meaning. A finding that says "the footnote was not removed" would still pass, so read the findings as well as the score. In these recorded runs, the before-and-after evidence in all 24 findings matches both PDFs. The scorer and its rules stay as they were frozen before the runs.
+
 ## Files
 
 - `build_reports.py`: draws `fixture/original.pdf` and `fixture/revised.pdf`

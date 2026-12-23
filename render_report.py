@@ -66,7 +66,7 @@ def render(run):
 <title>PDF revision review</title><style>{STYLE}</style></head><body><main>
 <header><h1>PDF revision review</h1><p>Reviewed by {escape(run['returned_model'])}</p>
 <div class="stats"><div><b>{len(groups['material'])}</b>material</div>
-<div><b>{len(groups['cosmetic'])}</b>cosmetic</div><div><b>{to_check}</b>to check by hand</div>
+<div><b>{len(groups['cosmetic'])}</b>cosmetic</div><div><b>{to_check}</b>flagged for review</div>
 <div><b>${run['cost_usd']['total']:.4f}</b>calculated API cost</div></div></header>
 <div class="notice">Written by an AI model. Check each item against both PDFs first.</div>
 <p>{escape(review['summary'])}</p>{sections}</main></body></html>
